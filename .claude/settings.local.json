@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install -e \".[dev]\")",
+      "Bash(python3 -m pip install -e \"/Users/waynefullen/semgraph[dev]\")",
+      "Bash(python3 -m pip install -e \".[dev]\")",
+      "Bash(python3 -m pytest tests/ -v)",
+      "Bash(python3 -m semgraph.cli analyze /Users/waynefullen/semantic-vuln-chain-analysis --since 90 --skip-llm --format cli -v)",
+      "Bash(python3 -m semgraph.cli -v analyze /Users/waynefullen/semantic-vuln-chain-analysis --since 90 --skip-llm --format cli)",
+      "Bash(git init)",
+      "Bash(git add -A)",
+      "Bash(git commit -m \"Initial commit: semgraph v0.1.0 - commit-level semantic reasoning for security analysis\")"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+semgraph = semgraph.cli:main

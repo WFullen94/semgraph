@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: semgraph
+Version: 0.1.0
+Summary: Commit-level semantic reasoning for security analysis
+Requires-Python: >=3.9
+Requires-Dist: click>=8.0
+Requires-Dist: rich>=13.0
+Requires-Dist: gitpython>=3.1
+Provides-Extra: treesitter
+Requires-Dist: tree-sitter>=0.23; extra == "treesitter"
+Requires-Dist: tree-sitter-javascript>=0.23; extra == "treesitter"
+Provides-Extra: llm
+Requires-Dist: anthropic>=0.40; extra == "llm"
+Requires-Dist: openai>=1.50; extra == "llm"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Provides-Extra: all
+Requires-Dist: semgraph[dev,llm,treesitter]; extra == "all"

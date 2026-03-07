@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semgraph"
+version = "0.1.0"
+description = "Commit-level semantic reasoning for security analysis"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "gitpython>=3.1",
+]
+
+[project.optional-dependencies]
+treesitter = [
+    "tree-sitter>=0.23",
+    "tree-sitter-javascript>=0.23",
+]
+llm = [
+    "anthropic>=0.40",
+    "openai>=1.50",
+]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+all = ["semgraph[treesitter,llm,dev]"]
+
+[project.scripts]
+semgraph = "semgraph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
